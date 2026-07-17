@@ -1,0 +1,106 @@
+.fan-hub-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+.fan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  margin: var(--spacing-sm);
+}
+
+.match-info h2 {
+  font-size: 1.2rem;
+  margin-bottom: var(--spacing-xs);
+}
+
+.timer {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  color: var(--color-warning);
+  font-weight: 600;
+}
+
+.icon-btn {
+  color: var(--color-text-primary);
+  transition: color 0.2s;
+}
+.icon-btn:hover {
+  color: var(--color-accent-primary);
+}
+
+.fan-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--spacing-sm);
+}
+
+.hub-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.main-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-md);
+  width: 100%;
+  padding: var(--spacing-lg);
+  font-size: 1.2rem;
+}
+
+.status-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-sm);
+}
+
+.status-card {
+  padding: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.status-card h3 {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+}
+
+.eco-badge {
+  background: var(--color-success);
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-full);
+  align-self: flex-start;
+  margin-top: var(--spacing-xs);
+}
+
+.fan-nav {
+  display: flex;
+  justify-content: space-around;
+  padding: var(--spacing-sm);
+  margin: var(--spacing-sm);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+}
+
+.nav-item.active {
+  color: var(--color-accent-primary);
+}

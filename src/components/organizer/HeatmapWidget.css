@@ -1,0 +1,98 @@
+.heatmap-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.stadium-graphic {
+  flex: 1;
+  background: #111827;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--glass-border);
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  align-content: center;
+  justify-content: center;
+}
+
+.stadium-zone {
+  width: 30%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  position: relative;
+  transition: background 0.3s ease;
+}
+
+.stadium-zone.density-low {
+  background: rgba(16, 185, 129, 0.2);
+  border: 1px solid var(--color-success);
+}
+
+.stadium-zone.density-medium {
+  background: rgba(245, 158, 11, 0.2);
+  border: 1px solid var(--color-warning);
+}
+
+.stadium-zone.density-high {
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid var(--color-danger);
+}
+
+.zone-name {
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.incident-indicator {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: var(--color-danger);
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.blink {
+  animation: blinker 1.5s linear infinite;
+}
+
+@keyframes blinker {
+  50% { opacity: 0; }
+}
+
+.heatmap-legend {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-md);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: 0.85rem;
+}
+
+.color-box {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.color-box.low { background: var(--color-success); }
+.color-box.medium { background: var(--color-warning); }
+.color-box.high { background: var(--color-danger); }
